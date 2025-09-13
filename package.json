@@ -1,0 +1,48 @@
+{
+  "name": "smart-transport-system",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "nodemon server/index.js",
+    "client": "vite",
+    "build": "vite build",
+    "start": "npm run build && node server/index.js",
+    "create-db": "node create-database.js",
+    "seed-db": "node seed-data.js",
+    "populate-data": "node populate-data.js",
+    "add-user-transactions": "node add-user-transactions.js",
+    "ensure-users": "node ensure-users.js",
+    "setup-full": "npm run create-db && npm run seed-db",
+    "setup-complete": "node setup-complete.js",
+    "verify-setup": "node verify-setup.js",
+    "migrate-user-schema": "node migrate-user-schema.js",
+    "verify-user-registration": "node verify-user-registration.js",
+    "test-user-registration": "node test-user-registration.js",
+    "test-errors": "node test-errors.js",
+    "test-auth": "node -e \"require('./test-errors.js').testAuthenticationErrors()\"",
+    "test-signup": "node -e \"require('./test-errors.js').testSignupErrors()\"",
+    "test-transactions": "node -e \"require('./test-errors.js').testTransactionErrors()\""
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.8.0",
+    "lucide-react": "^0.263.1",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "axios": "^1.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.3",
+    "vite": "^4.4.5",
+    "concurrently": "^8.2.0",
+    "nodemon": "^3.0.1",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24"
+  }
+}

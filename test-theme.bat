@@ -1,0 +1,9 @@
+@echo off
+echo Installing dependencies...
+npm install
+
+echo Building CSS...
+npx tailwindcss -i ./src/index.css -o ./dist/output.css --watch
+
+echo Starting development server...
+npm run dev

@@ -1,0 +1,13 @@
+@echo off
+echo Starting Smart Transport System...
+echo.
+echo Installing dependencies...
+call npm install
+echo.
+echo Setting up database...
+call npm run create-db
+call npm run seed-db
+echo.
+echo Starting application...
+call npm run dev
+pause

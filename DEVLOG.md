@@ -14,3 +14,4 @@
 - 2026-02-09: Noted a few naming nits while browsing the source and left reminders for a cleanup pass.
 - 2026-02-11: Scanned the README for stale links and flagged anything worth revisiting.
 - 2026-12-31: wrote down a two-line plan for the first week of January.
+- 2026-01-16: Tidied up my notes for this repo and parked a few ideas for later.

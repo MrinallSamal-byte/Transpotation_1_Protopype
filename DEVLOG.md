@@ -5,3 +5,4 @@
 - 2026-01-05: Kept things short today: just a review pass and a note for next time.
 - 2026-01-12: Read through the older notes and merged the duplicates.
 - 2026-01-14: Re-read the last few commits to pick up the thread before the next change.
+- 2026-01-17: Checked the notes against the current state of the repo.

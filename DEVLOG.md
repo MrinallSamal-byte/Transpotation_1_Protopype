@@ -8,3 +8,4 @@
 - 2026-01-17: Checked the notes against the current state of the repo.
 - 2026-01-19: Small catch-up session: read the latest notes and added one thought.
 - 2026-01-24: Small planning note: split the next batch of work into two short sessions.
+- 2026-01-27: Did a quick read-through of the main entry points for context.

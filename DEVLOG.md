@@ -12,3 +12,4 @@
 - 2026-01-30: Short review of the project's structure; nothing looked out of place.
 - 2026-02-04: Looked at the file structure again and wrote down a simpler way to describe it.
 - 2026-02-09: Noted a few naming nits while browsing the source and left reminders for a cleanup pass.
+- 2026-02-11: Scanned the README for stale links and flagged anything worth revisiting.

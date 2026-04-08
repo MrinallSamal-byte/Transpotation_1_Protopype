@@ -18,3 +18,4 @@
 - 2026-02-11: Quick pass over open items; moved the small doc improvements to the top of the list.
 - 2026-02-14: Glanced over the configuration files and wrote down what each one does.
 - 2026-02-28: Spent a few minutes thinking about how to make the docs easier to skim.
+- 2026-04-08: Small pause to sketch the next tweak on paper; details saved for later.

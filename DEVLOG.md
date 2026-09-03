@@ -20,3 +20,4 @@
 - 2026-02-28: Spent a few minutes thinking about how to make the docs easier to skim.
 - 2026-04-08: Small pause to sketch the next tweak on paper; details saved for later.
 - 2026-08-23: Listed a few minor wording fixes for the docs and left them queued.
+- 2026-09-03: Confirmed the local setup still matches what the README describes.

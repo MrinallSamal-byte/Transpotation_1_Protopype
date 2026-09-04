@@ -21,3 +21,4 @@
 - 2026-04-08: Small pause to sketch the next tweak on paper; details saved for later.
 - 2026-08-23: Listed a few minor wording fixes for the docs and left them queued.
 - 2026-09-03: Confirmed the local setup still matches what the README describes.
+- 2026-09-04: Looked at how similar small projects structure their docs for ideas.

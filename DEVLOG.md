@@ -13,3 +13,4 @@
 - 2026-02-04: Looked at the file structure again and wrote down a simpler way to describe it.
 - 2026-02-09: Noted a few naming nits while browsing the source and left reminders for a cleanup pass.
 - 2026-02-11: Scanned the README for stale links and flagged anything worth revisiting.
+- 2026-12-31: wrote down a two-line plan for the first week of January.
